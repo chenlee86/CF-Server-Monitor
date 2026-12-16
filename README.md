@@ -2,6 +2,8 @@
 
 # CF-Server-Monitor
 
+本分支基于 [huilang-me/CF-Server-Monitor](https://github.com/huilang-me/CF-Server-Monitor)，增加 [CT8 无 root 部署、SQLite 迁移与 Horizon 苹果风格样式](ct8/README.md)。
+
 基于 Cloudflare Workers、D1 和 Durable Objects 的轻量级多服务器监控面板。
 
 <p>

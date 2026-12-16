@@ -1,0 +1,19 @@
+*.enc
+*.tgz
+*.part*
+*.sqlite*
+*.ready
+*.pub
+*.pem
+*.csr
+*.tls
+__pycache__/
+
+# Local one-off deployment helpers and private runtime state
+switch.py
+certificate.py
+transfer.mjs
+*.log
+*.pid
+*.count
+cron.enabled
